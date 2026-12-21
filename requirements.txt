@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+pydantic
+# Dibutuhkan hanya untuk menjalankan tes API dengan TestClient.
+httpx

@@ -1,0 +1,10 @@
+kode_ruangan,nama,gedung,jenis,kapasitas,jenis_ac,perangkat_tayang
+A408,Ruang A408,A,Ruangan Biasa,40,AC Aqua YV,Infocus Epson X300
+A410,Ruang A410,A,Ruangan Biasa,40,AC Aqua YV,Infocus Epson X300
+R1001,Arbitrase,R,Ruang Khusus,30,AC Daikin,Smart TV
+B316,Ruang B316,B,Ruangan Biasa,35,AC Daikin,
+A315,Ruang A315,A,Ruangan Biasa,,,
+A402,Ruang A402,A,Ruangan Biasa,,,
+A404,Ruang A404,A,Ruangan Biasa,,,
+A406,Ruang A406,A,Ruangan Biasa,,,
+A418,Ruang A418,A,Ruangan Biasa,,,

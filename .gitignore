@@ -1,0 +1,26 @@
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+
+# Local databases and SQLite sidecar files
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/*.sqlite3-*
+
+# Frontend dependencies and generated build
+node_modules/
+frontend/dist/
+
+# Local editor and agent settings
+.codex/
+
+# User-provided source workbook; seed CSVs remain tracked
+JADWAL.xlsx

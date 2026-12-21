@@ -1,0 +1,26 @@
+﻿kode_ruangan,judul,pengampu,kelas_peserta,mulai,selesai
+A315,Pengantar Sistem Informasi,"Dr. Hendi Sama, S.Kom., M.M.e-Business.",1SIPA,2026-12-08T09:50:00+07:00,2026-12-08T12:20:00+07:00
+A315,Teknik Pemograman,"Herman, S.Kom., M.Kom.",1SIPA,2026-12-08T13:10:00+07:00,2026-12-08T15:40:00+07:00
+A402,Pengantar Sistem Informasi,"Muhamad Dody Firmansyah, S.Kom., M.MSI.",1SIMA,2026-12-08T18:00:00+07:00,2026-12-08T20:00:00+07:00
+A404,Arsitektur dan Organisasi Komputer,"Tony Tan, S.Kom., M.Kom",1SIMB,2026-12-08T18:00:00+07:00,2026-12-08T20:00:00+07:00
+A406,Arsitektur dan Organisasi Komputer,"Jaslina, S.Kom., M.A",1SIMC,2026-12-08T18:00:00+07:00,2026-12-08T20:00:00+07:00
+A408,Desain Interaksi,"Genta Victory Yusera, S.Tr.Kom., M.Sn",1SIMD,2026-12-08T18:00:00+07:00,2026-12-08T20:00:00+07:00
+A402,Arsitektur dan Organisasi Komputer,"Tony Tan, S.Kom., M.Kom",1SIMA,2026-12-08T20:00:00+07:00,2026-12-08T22:00:00+07:00
+A404,Pengantar Sistem Informasi,"Muhamad Dody Firmansyah, S.Kom., M.MSI.",1SIMB,2026-12-08T20:00:00+07:00,2026-12-08T22:00:00+07:00
+A406,Desain Interaksi,"Genta Victory Yusera, S.Tr.Kom., M.Sn",1SIMC,2026-12-08T20:00:00+07:00,2026-12-08T22:00:00+07:00
+A408,Arsitektur dan Organisasi Komputer,"Jaslina, S.Kom., M.A",1SIMD,2026-12-08T20:00:00+07:00,2026-12-08T22:00:00+07:00
+A315,Arsitektur dan Organisasi Komputer,"Tony Tan, S.Kom., M.Kom",1SIPA,2026-12-09T09:50:00+07:00,2026-12-09T12:00:00+07:00
+A315,Sistem Multimedia,"Jaslina, S.Kom., M.A",1SIPA,2026-12-09T13:10:00+07:00,2026-12-09T15:40:00+07:00
+A402,Desain Interaksi,"Jimmy Pratama, S.Kom., M.MSI.",1SIMA,2026-12-09T18:00:00+07:00,2026-12-09T20:00:00+07:00
+A406,Teknik Pemograman,"Fredian Simanjuntak, S.Kom., M.Kom.",1SIMC,2026-12-09T18:00:00+07:00,2026-12-09T20:00:00+07:00
+A418,Sistem Multimedia,"Deli, S.Kom., M.M.S.I.",1SIMB,2026-12-09T18:00:00+07:00,2026-12-09T19:20:00+07:00
+A402,Sistem Multimedia,"Deli, S.Kom., M.M.S.I.",1SIMA,2026-12-09T20:00:00+07:00,2026-12-09T22:00:00+07:00
+A408,Teknik Pemograman,"Fredian Simanjuntak, S.Kom., M.Kom.",1SIMD,2026-12-09T20:00:00+07:00,2026-12-09T22:00:00+07:00
+A315,Desain Interaksi,"Jaslina, S.Kom., M.A",1SIPA,2026-12-10T09:50:00+07:00,2026-12-10T12:50:00+07:00
+A404,Teknik Pemograman,"Syaeful Anas Aklani, S.Kom., M.Kom.",1SIMB,2026-12-10T18:00:00+07:00,2026-12-10T20:00:00+07:00
+A406,Sistem Multimedia,"Deli, S.Kom., M.M.S.I.",1SIMC,2026-12-10T18:00:00+07:00,2026-12-10T20:00:00+07:00
+A408,Pengantar Sistem Informasi,"Muhamad Dody Firmansyah, S.Kom., M.MSI.",1SIMD,2026-12-19T18:00:00+07:00,2026-12-19T20:00:00+07:00
+A402,Teknik Pemograman,"Syaeful Anas Aklani, S.Kom., M.Kom.",1SIMA,2026-12-10T20:00:00+07:00,2026-12-10T22:00:00+07:00
+A404,Desain Interaksi,"Bayu Syahputra, S.Kom., M.A",1SIMB,2026-12-10T20:00:00+07:00,2026-12-10T22:00:00+07:00
+A406,Pengantar Sistem Informasi,"Muhamad Dody Firmansyah, S.Kom., M.MSI.",1SIMC,2026-12-10T20:00:00+07:00,2026-12-10T22:00:00+07:00
+A408,Sistem Multimedia,"Deli, S.Kom., M.M.S.I.",1SIMD,2026-12-19T20:00:00+07:00,2026-12-19T22:00:00+07:00
